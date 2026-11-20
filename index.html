@@ -3,293 +3,246 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-<title>成品在线试看试听总台 · 壳记 + WaitCam + itch.io 赛博包 + 抖音汽水音乐包</title>
+<title>实盘定位重做版 · 三套真能打成品总览台</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
   body {
-    background: #090d16;
+    background: #0b0f19;
     color: #eef3fb;
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
-    padding: 20px 16px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+    padding: 18px 14px 64px;
     max-width: 1180px;
     margin: 0 auto;
-    line-height: 1.5;
+    line-height: 1.55;
   }
   header {
-    background: linear-gradient(135deg, #131c31 0%, #0e1422 100%);
+    background: linear-gradient(135deg, #162138 0%, #0f1626 100%);
     border: 1px solid rgba(255,255,255,0.1);
     border-radius: 18px;
-    padding: 20px 18px;
-    margin-bottom: 20px;
-  }
-  header h1 { font-size: 21px; margin-bottom: 6px; color: #ffffff; }
-  header p { font-size: 13px; color: #9db0cc; }
-  .tabs {
-    display: flex;
-    gap: 8px;
-    overflow-x: auto;
-    padding-bottom: 6px;
+    padding: 18px;
     margin-bottom: 18px;
   }
+  header h1 { font-size: 20px; margin-bottom: 6px; color: #fff; }
+  header p { font-size: 13px; color: #9db0cc; }
+  .tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 16px; }
   .tab-pill {
-    flex-shrink: 0;
-    background: #141c2e;
-    border: 1px solid rgba(255,255,255,0.12);
-    color: #c9d7ee;
-    padding: 8px 14px;
-    border-radius: 99px;
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
+    flex-shrink: 0; background: #151e32; border: 1px solid rgba(255,255,255,0.14);
+    color: #d0ddf2; padding: 8px 14px; border-radius: 99px; font-size: 13px; font-weight: 600; text-decoration: none;
   }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 18px;
-  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; margin-bottom: 18px; }
   .card {
-    background: #121827;
-    border: 1px solid rgba(255,255,255,0.09);
-    border-radius: 18px;
-    padding: 18px;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
+    background: #131a2a; border: 1px solid rgba(255,255,255,0.09); border-radius: 18px;
+    padding: 18px; display: flex; flex-direction: column; gap: 12px;
   }
-  .badge {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 700;
-    padding: 4px 10px;
-    border-radius: 99px;
-    width: fit-content;
-  }
-  .b-purple { background: rgba(168,130,255,0.18); color: #cbb2ff; }
-  .b-orange { background: rgba(255,138,42,0.18); color: #ffab66; }
-  .b-cyan   { background: rgba(0,240,255,0.16); color: #54f5ff; }
-  .b-pink   { background: rgba(255,77,136,0.18); color: #ff8fb3; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; width: fit-content; }
+  .b-green  { background: rgba(138,186,126,0.2); color: #a7e49b; }
+  .b-purple { background: rgba(168,130,255,0.2); color: #cbb2ff; }
+  .b-orange { background: rgba(255,138,42,0.2); color: #ffad68; }
+  .b-pink   { background: rgba(255,86,142,0.2); color: #ff94b8; }
   .card h2 { font-size: 18px; color: #fff; }
-  .desc { font-size: 13px; color: #9fb0c9; }
-  video {
-    width: 100%;
-    border-radius: 12px;
-    background: #04060b;
-    max-height: 520px;
+  .proof {
+    background: rgba(255,255,255,0.04); border-left: 3px solid #63d8b8;
+    padding: 9px 12px; border-radius: 8px; font-size: 12.5px; color: #c8d8ef;
   }
-  .preview-img {
-    width: 100%;
-    border-radius: 12px;
-    border: 1px solid rgba(255,255,255,0.08);
-  }
+  video, .preview-img { width: 100%; border-radius: 12px; background: #05070c; border: 1px solid rgba(255,255,255,0.08); }
+  video { max-height: 520px; }
   .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
   .btn {
-    flex: 1;
-    min-width: 140px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: #00e4ff;
-    color: #041019;
-    font-weight: 700;
-    font-size: 14px;
-    padding: 11px 14px;
-    border-radius: 10px;
-    text-decoration: none;
-    border: none;
-    cursor: pointer;
-    text-align: center;
+    flex: 1; min-width: 140px; display: inline-flex; align-items: center; justify-content: center;
+    background: #7cd48c; color: #091a0d; font-weight: 700; font-size: 14px;
+    padding: 11px 14px; border-radius: 10px; text-decoration: none; text-align: center;
   }
-  .btn.secondary {
-    background: rgba(255,255,255,0.08);
-    color: #e6eefc;
-    border: 1px solid rgba(255,255,255,0.16);
-  }
-  .sfx-list {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    background: rgba(255,255,255,0.03);
-    padding: 12px;
-    border-radius: 12px;
-  }
-  .sfx-item {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    font-size: 13px;
-    color: #dbe6f7;
-  }
+  .btn.secondary { background: rgba(255,255,255,0.08); color: #e8f0fc; border: 1px solid rgba(255,255,255,0.16); }
+  .sfx-list { display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.03); padding: 12px; border-radius: 12px; }
+  .sfx-item { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; color: #dce7f8; }
   .play-chip {
-    background: #1f2b46;
-    border: 1px solid rgba(0,228,255,0.35);
-    color: #7ef6ff;
-    border-radius: 8px;
-    padding: 6px 12px;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    flex-shrink: 0;
+    background: #1f2b46; border: 1px solid rgba(124,212,140,0.45); color: #9df0aa;
+    border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: 600; cursor: pointer; flex-shrink: 0;
   }
-  .play-chip.playing { background: #00e4ff; color: #051018; }
+  .play-chip.playing { background: #7cd48c; color: #08180c; }
   .song-box {
-    background: rgba(255,255,255,0.035);
-    border: 1px solid rgba(255,255,255,0.08);
-    border-radius: 12px;
-    padding: 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px;
   }
   .song-head { display: flex; align-items: center; gap: 12px; }
-  .song-head img { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; }
-  .song-meta h3 { font-size: 15px; color: #fff; }
-  .song-meta span { font-size: 12px; color: #9ab0ce; }
-  audio { width: 100%; height: 36px; }
+  .song-head img { width: 64px; height: 64px; border-radius: 10px; object-fit: cover; }
+  .song-meta h3 { font-size: 16px; color: #fff; margin-bottom: 3px; }
+  .song-meta span { font-size: 12px; color: #a4b8d4; }
+  audio { width: 100%; height: 38px; }
+  details { font-size: 12.5px; color: #b5c6df; background: rgba(0,0,0,0.22); padding: 10px 12px; border-radius: 8px; white-space: pre-line; }
+  summary { cursor: pointer; color: #ff94b8; font-weight: 600; margin-bottom: 4px; }
 </style>
 </head>
 <body>
   <header>
-    <h1>三套视频音效升级 + 海外资产包 + 抖音发歌总台</h1>
-    <p>手机端与电脑端通用直开版 · 点按下方播放器即可直接看视频、试听音效与完整单曲</p>
+    <h1>按真实人群与同行实盘彻底重做版（2026-11-20）</h1>
+    <p>全部通过苹果官方审核规矩、itch.io 热销漏斗结构与汽水音乐爆款歌标准核验，手机电脑均可一键试看试听。</p>
   </header>
 
   <nav class="tabs">
-    <a class="tab-pill" href="#sec-cyber">① 海外 $9.9 游戏主菜单包</a>
-    <a class="tab-pill" href="#sec-apps">② 壳记 &amp; WaitCam 视频音效</a>
-    <a class="tab-pill" href="#sec-douyin">③ 抖音汽水音乐 3 首现成投稿包</a>
+    <a class="tab-pill" href="#sec-cozy">① itch.io 温馨完整包 ($0+$4.99)</a>
+    <a class="tab-pill" href="#sec-apps">② 苹果合规范实机 UI 视频</a>
+    <a class="tab-pill" href="#sec-douyin">③ 抖音汽水 2 首真中文人声爆款歌</a>
   </nav>
 
-  <div class="grid" id="sec-cyber" style="margin-bottom:20px;">
+  <!-- 1. COZY FROST -->
+  <div class="grid" id="sec-cozy">
     <section class="card">
-      <span class="badge b-cyan">海外 itch.io $9.9 成品包 · 已瘦身至 11.1MB</span>
-      <h2>NEON BREACH：赛博终端动态主菜单 + 无缝循环配乐包</h2>
-      <p class="desc">1080p 雨夜霓虹无缝循环背景 + 2x 透明切图按钮/弹窗/HUD + 3 首无缝循环配乐 (.OGG/.MP3) + 4 段科幻交互音效。</p>
-      <video controls loop muted playsinline preload="metadata" poster="./cyber/itch-cover-630x500.png" src="./cyber/Package/Backgrounds/cyber_menu_loop_1080p.mp4"></video>
+      <span class="badge b-green">海外 itch.io 重做 · 对标热销榜第 1 梯队</span>
+      <h2>COZY FROST：温馨视觉小说 / 种田独立游戏 55+ 组件 + 20 音效完整包</h2>
+      <div class="proof">
+        <b>为什么砍掉旧赛博包改做这套：</b>itch.io 买量最大的人群是 Cozy/种田/视觉小说（Ren'Py/Godot）独立作者，且买家要求滑条/开关/背包/图标齐全；采用已跑通的 <b>$0 免费引流版吸下载 → $4.99 完整包冲动买单</b>（两包均 &lt;8MB）。
+      </div>
+      <img class="preview-img" src="./cozy/itch-cover-630x500.png" alt="Cozy Frost Cover" />
+      <img class="preview-img" src="./cozy/CozyFrost_UI_Showcase_Sheet.png" alt="55+ UI Components Sheet" />
       <div class="btn-row">
-        <a class="btn" href="./cyber/Demo/index.html">🎮 点此全屏实测交互式游戏主菜单</a>
-        <a class="btn secondary" href="./cyber/CyberTerminal-Menu-Pack-v1.0.zip" download>⬇ 下载完整上架包 (11.1MB)</a>
+        <a class="btn" href="./cozy/Demo/index.html">🎮 点此实测交互式视觉小说 + 设置/背包手感</a>
+      </div>
+      <div class="btn-row">
+        <a class="btn secondary" href="./cozy/CozyFrost-Lite-FREE.zip" download>⬇ 免费引流版 Lite (2.5MB)</a>
+        <a class="btn secondary" href="./cozy/CozyFrost-Pro-Complete-v1.0.zip" download>⬇ $4.99 完整 Pro 包 (7.7MB)</a>
       </div>
       <div class="sfx-list">
-        <div class="sfx-item"><span>01 主菜单无缝循环 · Neon Rain (96 BPM)</span><button class="play-chip" onclick="toggleAudio(this, './cyber/Package/Audio/BGM/01_MainMenu_NeonRain_Loop.mp3', true)">▶ 试听</button></div>
-        <div class="sfx-item"><span>02 潜行黑客循环 · Data Vault (108 BPM)</span><button class="play-chip" onclick="toggleAudio(this, './cyber/Package/Audio/BGM/02_Exploration_DataVault_Loop.mp3', true)">▶ 试听</button></div>
-        <div class="sfx-item"><span>03 Boss 战高能循环 · Overclock (126 BPM)</span><button class="play-chip" onclick="toggleAudio(this, './cyber/Package/Audio/BGM/03_BossCombat_Overclock_Loop.mp3', true)">▶ 试听</button></div>
-        <div class="sfx-item"><span>科幻按钮确认音 (ui_click_confirm)</span><button class="play-chip" onclick="toggleAudio(this, './cyber/Package/Audio/SFX/ui_click_confirm.wav', false)">▶ 点听</button></div>
-        <div class="sfx-item"><span>故障警报音效 (ui_glitch_alert)</span><button class="play-chip" onclick="toggleAudio(this, './cyber/Package/Audio/SFX/ui_glitch_alert.wav', false)">▶ 点听</button></div>
+        <div class="sfx-item"><span>BGM 01 · 清晨抹茶咖啡馆 (86 BPM 无缝循环)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/BGM/01_Morning_Matcha_Cafe_Loop.mp3', true)">▶ 试听</button></div>
+        <div class="sfx-item"><span>BGM 02 · 雨后午茶 Lo-Fi (78 BPM 无缝循环)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/BGM/02_Rainy_Afternoon_LoFi_Loop.mp3', true)">▶ 试听</button></div>
+        <div class="sfx-item"><span>BGM 03 · 樱花庭院黄昏 (94 BPM 无缝循环)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/BGM/03_Sakura_Twilight_Loop.mp3', true)">▶ 试听</button></div>
+        <div class="sfx-item"><span>治愈 SFX · 存档星光竖琴 (save_sparkle)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/SFX/13_ui_save_sparkle.wav', false)">▶ 点听</button></div>
+        <div class="sfx-item"><span>治愈 SFX · 收获金币清脆双响 (coin_collect)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/SFX/16_ui_coin_collect.wav', false)">▶ 点听</button></div>
       </div>
     </section>
   </div>
 
-  <div class="grid" id="sec-apps" style="margin-bottom:20px;">
+  <!-- 2. APPLE APPS -->
+  <div class="grid" id="sec-apps">
     <section class="card">
-      <span class="badge b-purple">苹果精品 ① · 壳记 FrameNote</span>
-      <h2>16.5s 商店预览宣传片 + 磁吸卡点声效</h2>
-      <p class="desc">前 5 秒 Veo 钛金属流光微距实拍感引入 → 灵动岛零遮挡套壳 → 三平台比例一键直出演示。</p>
+      <span class="badge b-purple">苹果精品 ① · 壳记 FrameNote（100% 合规纯界面录屏）</span>
+      <h2>16s 静音秒懂预览片：直打 iPhone 18PM 与真透明底痛点</h2>
+      <div class="proof">
+        <b>重做依据：</b>删掉必拒审的黑桌摆拍画面；按刚抓的中国区同行差评，第 1 秒直给「首发适配 iPhone 18 Pro Max + 灵动岛零遮挡」，第 5 秒封面帧展示棋盘格「真透明底 PNG」，告别白底发糊。
+      </div>
       <video controls playsinline preload="metadata" poster="./framenote/poster.jpg" src="./framenote/preview.mp4"></video>
       <div class="sfx-list">
-        <div class="sfx-item"><span>完整科技感配乐 (118 BPM)</span><button class="play-chip" onclick="toggleAudio(this, './framenote/bgm.mp3', false)">▶ 试听</button></div>
         <div class="sfx-item"><span>磁吸套壳咔哒声 (magnetic_snap)</span><button class="play-chip" onclick="toggleAudio(this, './framenote/sfx/magnetic_snap.wav', false)">▶ 点听</button></div>
         <div class="sfx-item"><span>三平台一键导出音 (export_chime)</span><button class="play-chip" onclick="toggleAudio(this, './framenote/sfx/export_triple_chime.wav', false)">▶ 点听</button></div>
       </div>
     </section>
 
     <section class="card">
-      <span class="badge b-orange">苹果精品 ② · WaitCam 派对胶片相机</span>
-      <h2>16.5s 商店预览片 + 3 款漏光框 + 4 段机械胶片声效</h2>
-      <p class="desc">凌晨 2 点天台碰杯强闪实拍感 + 800T 真实齿孔相框叠加 + 充能/快门/过片/开封全套拟真声效。</p>
+      <span class="badge b-orange">苹果精品 ② · WaitCam（100% 贴合小红书年轻女生审美）</span>
+      <h2>16s 静音秒懂预览片：中国女生 CCD 冷白皮 + 撕拉仪式感</h2>
+      <div class="proof">
+        <b>重做依据：</b>删掉劝退国人的欧美啤酒模特，换成 18–26 岁女生最爱的夜景仙女棒 CCD 冷白皮与咖啡探店实拍；直打同行差评「支持导入相册旧照补调色」与「拒绝 NOMO ¥188/年天价订阅」。
+      </div>
       <video controls playsinline preload="metadata" poster="./waitcam/poster.jpg" src="./waitcam/preview.mp4"></video>
-      <img class="preview-img" src="./waitcam/showcase.png" alt="WaitCam 3款漏光框总览" />
+      <img class="preview-img" src="./waitcam/showcase.png" alt="WaitCam 3款氛围感相框" />
       <div class="sfx-list">
-        <div class="sfx-item"><span>完整复古胶片配乐 (104 BPM)</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/bgm.mp3', false)">▶ 试听</button></div>
         <div class="sfx-item"><span>① 35mm 双帘机械快门声</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/shutter_35mm_click.wav', false)">▶ 点听</button></div>
         <div class="sfx-item"><span>② 胶卷拨轮棘轮过片声</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/film_wind_gear.wav', false)">▶ 点听</button></div>
-        <div class="sfx-item"><span>③ 闪光灯电容高频充能声</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/flash_capacitor_charge.wav', false)">▶ 点听</button></div>
-        <div class="sfx-item"><span>④ 12 小时暗房到期开封铃</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/darkroom_unseal_chime.wav', false)">▶ 点听</button></div>
+        <div class="sfx-item"><span>③ 闪光灯电容充能蜂鸣</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/flash_capacitor_charge.wav', false)">▶ 点听</button></div>
+        <div class="sfx-item"><span>④ 12h 暗房到期开封铃</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/darkroom_unseal_chime.wav', false)">▶ 点听</button></div>
       </div>
     </section>
   </div>
 
+  <!-- 3. DOUYIN MANDARIN VOCAL HITS -->
   <div class="grid" id="sec-douyin">
     <section class="card">
-      <span class="badge b-pink">抖音 / 汽水音乐投稿现成物料包（无损 FLAC + 3000×3000 封面）</span>
-      <h2>3 首抓耳纯音乐完整版（直接传 music.douyin.com 坐收挂歌分成）</h2>
-      <p class="desc">已按「汽水音乐合作平台（原抖音炙热星河）」官方规格备齐：无损 FLAC 音频（均 &lt;18MB）+ 3000×3000 高清无水印正方形封面。</p>
+      <span class="badge b-pink">抖音 / 汽水音乐重做 · 2 首带完整中文人声歌词爆款向新歌</span>
+      <h2>按 2026 千万播放公式重制：前 2 秒直接进副歌人声，零拖沓前奏</h2>
+      <div class="proof">
+        <b>为什么删掉旧纯音乐：</b>2026 汽水音乐和抖音能被人挂视频带火的，必须带高辨识度中文人声与强情绪/玩梗歌词。下面两首分别瞄准「深夜车载情绪党」与「打工人下班跟拍党」，已备齐无损 FLAC（&lt;18MB）+ 3000px 封面 + 完整歌词。
+      </div>
 
       <div class="song-box">
         <div class="song-head">
-          <img src="./douyin/01_霓虹夜雨_NeonRain_cover_3000.jpg" alt="霓虹夜雨" />
+          <img src="./douyin/01_体面人_烟嗓情感男声_cover_3000.jpg" alt="体面人" />
           <div class="song-meta">
-            <h3>① 霓虹夜雨 (Neon Rain)</h3>
-            <span>时长 2:54 · 赛博夜景/开车兜风/悬疑卡点 BGM</span>
+            <h3>①《体面人》· 烟嗓深情男声</h3>
+            <span>适配：深夜开车 / 加班独白 / 成年人心酸图文挂载</span>
           </div>
         </div>
-        <audio controls preload="none" src="./douyin/01_霓虹夜雨_NeonRain.mp3"></audio>
+        <audio controls preload="none" src="./douyin/01_体面人_烟嗓情感男声.mp3"></audio>
+        <details><summary>点此展开复制完整歌词（投汽水音乐直接粘贴）</summary>白天笑着说没关系 晚上躲进车里不敢喘气
+成年人的体面 不过是咽下委屈
+手机亮了又暗下去 谁在乎你今天累不累
+活成别人眼里的稳重 却弄丢了自己
+
+加班到十一点的地铁口 冷风吹醒半醉的念头
+工资刚到账就分给房租 剩下的只够买几两温柔
+老家打来电话问过得好不好 笑着说挺好 别为我操劳
+挂断那一秒 红了眼角 却连哭都要找个没人的墙角
+
+白天笑着说没关系 晚上躲进车里不敢喘气
+成年人的体面 不过是咽下委屈
+手机亮了又暗下去 谁在乎你今天累不累
+活成别人眼里的稳重 却弄丢了自己
+
+如果重来一次 能不能别这么懂事
+哪怕任性一回 也不算白来这人世
+
+敬每个咬牙挺过来的深夜 敬镜子里不肯认输的眼
+明天天一亮 照样体面 笑着走进人海里面</details>
         <div class="btn-row">
-          <a class="btn secondary" href="./douyin/01_霓虹夜雨_NeonRain.flac" download>⬇ 下载无损 FLAC (17MB)</a>
-          <a class="btn secondary" href="./douyin/01_霓虹夜雨_NeonRain_cover_3000.jpg" download>⬇ 下载 3000px 封面</a>
+          <a class="btn secondary" href="./douyin/01_体面人_烟嗓情感男声.flac" download>⬇ 无损 FLAC</a>
+          <a class="btn secondary" href="./douyin/01_体面人_烟嗓情感男声_cover_3000.jpg" download>⬇ 3000px 封面</a>
+          <a class="btn secondary" href="./douyin/01_体面人_烟嗓情感男声_lyrics.txt" download>⬇ 歌词 TXT</a>
         </div>
       </div>
 
       <div class="song-box">
         <div class="song-head">
-          <img src="./douyin/02_凌晨两点半的胶卷_2AMFilm_cover_3000.jpg" alt="凌晨两点半的胶卷" />
+          <img src="./douyin/02_下班魂才归位_打工人魔性女声_cover_3000.jpg" alt="下班魂才归位" />
           <div class="song-meta">
-            <h3>② 凌晨两点半的胶卷 (2AM Film)</h3>
-            <span>时长 2:53 · 聚会Vlog/复古胶片/松弛感探店 BGM</span>
+            <h3>②《下班魂才归位》· 俏皮魔性女声 + Rap</h3>
+            <span>适配：下班打卡卡点 / 职场搞笑吐槽 / 大学生早八跟拍</span>
           </div>
         </div>
-        <audio controls preload="none" src="./douyin/02_凌晨两点半的胶卷_2AMFilm.mp3"></audio>
-        <div class="btn-row">
-          <a class="btn secondary" href="./douyin/02_凌晨两点半的胶卷_2AMFilm.flac" download>⬇ 下载无损 FLAC (12.6MB)</a>
-          <a class="btn secondary" href="./douyin/02_凌晨两点半的胶卷_2AMFilm_cover_3000.jpg" download>⬇ 下载 3000px 封面</a>
-        </div>
-      </div>
+        <audio controls preload="none" src="./douyin/02_下班魂才归位_打工人魔性女声.mp3"></audio>
+        <details><summary>点此展开复制完整歌词（投汽水音乐直接粘贴）</summary>早八像游魂 午饭靠咖啡撑
+老板画的饼 比我脸还大三分
+滴的一声打卡 下班魂才归位
+奶茶加冰 快乐双倍 明天再说累不累
 
-      <div class="song-box">
-        <div class="song-head">
-          <img src="./douyin/03_极光快门_CrystalSnap_cover_3000.jpg" alt="极光快门" />
-          <div class="song-meta">
-            <h3>③ 极光快门 (Crystal Snap)</h3>
-            <span>时长 2:53 · 数码开箱/干货教程/科技轻快卡点 BGM</span>
-          </div>
-        </div>
-        <audio controls preload="none" src="./douyin/03_极光快门_CrystalSnap.mp3"></audio>
+周一闹钟响三遍 灵魂还在被窝里冬眠
+打开表格眼发花 群里还在艾特全体加班啦
+工资条看一眼 心跳漏半拍
+账单排着队 问我还不还
+
+早八像游魂 午饭靠咖啡撑
+老板画的饼 比我脸还大三分
+滴的一声打卡 下班魂才归位
+奶茶加冰 快乐双倍 明天再说累不累
+
+别问我理想是什么 理想就是准点下班不背锅
+方案改了第八版 最后说还是第一版好看
+深呼吸 微笑脸 下班路上我最闪耀像闪电
+
+滴的一声打卡 下班魂才归位
+风吹过来 自由万岁 谁也别发微信让我回</details>
         <div class="btn-row">
-          <a class="btn secondary" href="./douyin/03_极光快门_CrystalSnap.flac" download>⬇ 下载无损 FLAC (14.8MB)</a>
-          <a class="btn secondary" href="./douyin/03_极光快门_CrystalSnap_cover_3000.jpg" download>⬇ 下载 3000px 封面</a>
+          <a class="btn secondary" href="./douyin/02_下班魂才归位_打工人魔性女声.flac" download>⬇ 无损 FLAC</a>
+          <a class="btn secondary" href="./douyin/02_下班魂才归位_打工人魔性女声_cover_3000.jpg" download>⬇ 3000px 封面</a>
+          <a class="btn secondary" href="./douyin/02_下班魂才归位_打工人魔性女声_lyrics.txt" download>⬇ 歌词 TXT</a>
         </div>
       </div>
     </section>
   </div>
 
 <script>
-  let activeAudio = null;
-  let activeBtn = null;
+  let activeAudio = null, activeBtn = null;
   function toggleAudio(btn, url, loop) {
     if (activeBtn === btn && activeAudio && !activeAudio.paused) {
-      activeAudio.pause();
-      btn.classList.remove("playing");
-      btn.textContent = btn.dataset.orig;
-      return;
+      activeAudio.pause(); btn.classList.remove("playing"); btn.textContent = btn.dataset.orig; return;
     }
     if (activeAudio) {
       activeAudio.pause();
-      if (activeBtn) {
-        activeBtn.classList.remove("playing");
-        activeBtn.textContent = activeBtn.dataset.orig;
-      }
+      if (activeBtn) { activeBtn.classList.remove("playing"); activeBtn.textContent = activeBtn.dataset.orig; }
     }
     if (!btn.dataset.orig) btn.dataset.orig = btn.textContent;
-    activeAudio = new Audio(url);
-    activeAudio.loop = !!loop;
-    activeBtn = btn;
-    btn.classList.add("playing");
-    btn.textContent = "⏹ 停止";
+    activeAudio = new Audio(url); activeAudio.loop = !!loop; activeBtn = btn;
+    btn.classList.add("playing"); btn.textContent = "⏹ 停止";
     activeAudio.play().catch(()=>{});
-    activeAudio.onended = () => {
-      btn.classList.remove("playing");
-      btn.textContent = btn.dataset.orig;
-    };
+    activeAudio.onended = () => { btn.classList.remove("playing"); btn.textContent = btn.dataset.orig; };
   }
 </script>
 </body>
