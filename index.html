@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-<title>实听实看验收版 · 三套已修透成品总览台</title>
+<title>全链路拿结果版 · 成品 + 引流视频 + 种草封面总览台</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
   body {
@@ -40,6 +40,7 @@
   .b-orange { background: rgba(255,138,42,0.2); color: #ffad68; }
   .b-pink   { background: rgba(255,86,142,0.2); color: #ff94b8; }
   .card h2 { font-size: 18px; color: #fff; }
+  .sub-h { font-size: 14px; color: #9fd8ff; font-weight: 700; margin-top: 6px; }
   .proof {
     background: rgba(255,255,255,0.04); border-left: 3px solid #63d8b8;
     padding: 9px 12px; border-radius: 8px; font-size: 12.5px; color: #c8d8ef;
@@ -75,125 +76,66 @@
 </head>
 <body>
   <header>
-    <h1>已逐项修透并实听实看验收版（2026-11-20）</h1>
-    <p>全量音频逐秒听过无错词、两支苹果预览片改为真机 UI + 官方 886×1920 零违规规格、itch.io 资产包补足 60 件 + 商业授权与整小节无缝循环。</p>
+    <h1>全链路拿结果版（产品 + 引流冷启动 + 转化闭环）</h1>
+    <p>补齐真正决定能不能赚钱的另外 75%：itch.io 动态 GIF 封面 + 页内试玩包 + Ren'Py/Godot 真配置；抖音「以画带歌」冷启动 9:16 视频；小红书 3:4 对比/氛围引流首图。</p>
   </header>
 
   <nav class="tabs">
-    <a class="tab-pill" href="#sec-cozy">① itch.io 温馨完整包 (60 UI + 授权)</a>
-    <a class="tab-pill" href="#sec-apps">② 苹果 886×1920 真 UI 预览片</a>
-    <a class="tab-pill" href="#sec-douyin">③ 抖音汽水 2 首真无损母带单曲</a>
+    <a class="tab-pill" href="#sec-cozy">① itch.io 动图封面 + 全套出单包</a>
+    <a class="tab-pill" href="#sec-douyin">② 抖音「以画带歌」冷启动视频 + 母带</a>
+    <a class="tab-pill" href="#sec-apps">③ 苹果 886×1920 预览 + 小红书首图</a>
   </nav>
 
   <!-- 1. COZY FROST -->
   <div class="grid" id="sec-cozy">
     <section class="card">
-      <span class="badge b-green">海外 itch.io 完整版 · 已补齐 60 件 UI + 商用授权 + 整小节无缝循环</span>
-      <h2>COZY FROST：60 枚模块化 UI + 20 枚音效 + 3 首整拍循环 BGM</h2>
+      <span class="badge b-green">海外 itch.io 全链路出单包 · 动图封面 + 页内试玩 + 真引擎模板</span>
+      <h2>COZY FROST：60 UI + Ren'Py/Godot4 模板 + 动态 GIF 封面</h2>
       <div class="proof">
-        <b>本轮修透的点：</b>重画心形/齿轮/树叶/时钟图标，补齐血条/标签页/提示条至实打实 <b>60 个 PNG</b>，按钮悬停发光状态清晰区分；内置 <b>LICENSE.txt 商业授权</b>与 <b>Ren'Py / Godot 九宫格边距指南</b>；3 首 BGM 全部按检测 BPM 卡死 12 小节整拍无缝循环（第 3 首已换成全程平稳治愈的木吉他+卡林巴）。
+        <b>补齐的拿结果关键环：</b>① <b>630×500 动态 GIF 封面（0.79MB）</b> 解决列表停滑点击率；② <b>独立 HTML5 页内试玩包</b> 让买家零下载直接试听音效与交互；③ Pro 包内置即拖即用的 <b>Ren'Py `cozy_frost_gui.rpy`</b>、<b>Godot 4 `.tres` 主题</b> 与 <b>Unity 九宫格表</b>；④ 配套 W-8BEN 0% 税与 Reddit/Lemma Soft 导流帖。
       </div>
-      <img class="preview-img" src="./cozy/itch-cover-630x500.png" alt="Cozy Frost Cover" />
+      <div class="sub-h">动态 GIF 封面实看（itch.io 列表页自动动起来吸点击）</div>
+      <img class="preview-img" src="./cozy/itch-cover-animated-630x500.gif" alt="Cozy Frost Animated GIF Cover" />
       <img class="preview-img" src="./cozy/CozyFrost_UI_Showcase_Sheet.png" alt="60 UI Components Sheet" />
       <div class="btn-row">
         <a class="btn" href="./cozy/Demo/index.html">🎮 点此实测交互式视觉小说 + 设置/背包手感</a>
       </div>
       <div class="btn-row">
-        <a class="btn secondary" href="./cozy/CozyFrost-Lite-FREE.zip" download>⬇ 免费引流版 Lite (2.6MB)</a>
-        <a class="btn secondary" href="./cozy/CozyFrost-Pro-Complete-v1.0.zip" download>⬇ $4.99 完整 Pro 包 (7.1MB)</a>
+        <a class="btn secondary" href="./cozy/CozyFrost-Lite-FREE.zip" download>⬇ $0 引流版 Lite (2.6MB)</a>
+        <a class="btn secondary" href="./cozy/CozyFrost-Pro-Complete-v1.0.zip" download>⬇ $4.99 Pro + 引擎模板 (7.1MB)</a>
+        <a class="btn secondary" href="./cozy/CozyFrost-HTML5-WebEmbed.zip" download>⬇ itch 页内试玩包 (5.2MB)</a>
       </div>
       <div class="sfx-list">
         <div class="sfx-item"><span>BGM 01 · 清晨抹茶咖啡馆 (12 小节整拍循环)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/BGM/01_Morning_Matcha_Cafe_Loop.mp3', true)">▶ 试听</button></div>
         <div class="sfx-item"><span>BGM 02 · 雨后午茶 Lo-Fi (12 小节整拍循环)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/BGM/02_Rainy_Afternoon_LoFi_Loop.mp3', true)">▶ 试听</button></div>
-        <div class="sfx-item"><span>BGM 03 · 樱花庭院黄昏 (新版平稳木吉他循环)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/BGM/03_Sakura_Twilight_Loop.mp3', true)">▶ 试听</button></div>
-        <div class="sfx-item"><span>重制 SFX · 柔和纸张翻页 (09_ui_page_flip)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/SFX/09_ui_page_flip.wav', false)">▶ 点听</button></div>
-        <div class="sfx-item"><span>治愈 SFX · 存档星光竖琴 (13_ui_save_sparkle)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/SFX/13_ui_save_sparkle.wav', false)">▶ 点听</button></div>
+        <div class="sfx-item"><span>BGM 03 · 樱花庭院黄昏 (平稳木吉他循环)</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/BGM/03_Sakura_Twilight_Loop.mp3', true)">▶ 试听</button></div>
+        <div class="sfx-item"><span>SFX · 柔和纸张翻页 / 存档星光竖琴</span><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/SFX/09_ui_page_flip.wav', false)">▶ 翻页</button><button class="play-chip" onclick="toggleAudio(this, './cozy/CozyFrost_Pro/Audio/SFX/13_ui_save_sparkle.wav', false)">▶ 存档</button></div>
       </div>
     </section>
   </div>
 
-  <!-- 2. APPLE APPS -->
-  <div class="grid" id="sec-apps">
-    <section class="card">
-      <span class="badge b-purple">苹果官方 886×1920 规格 · 壳记 FrameNote（真实 iOS 26 界面）</span>
-      <h2>16s 实机 UI 预览片：100% 对应真实代码功能，零价签零虚假宣传</h2>
-      <div class="proof">
-        <b>本轮修透的点：</b>改为现代全面屏 iPhone 唯一合规分辨率 <b>886×1920</b>；基于 iPhone 18 Pro Max 模拟器跑出来的真实 iOS 26 界面，删掉虚假「透明底 PNG」与所有价格文字，精准展示实装的 <b>iPhone / MacBook 套壳 + 3:4/9:16/16:9 一键三连 + 离线语音金句卡</b>。
-      </div>
-      <video controls playsinline preload="metadata" poster="./framenote/poster.jpg" src="./framenote/preview.mp4"></video>
-      <div class="sfx-list">
-        <div class="sfx-item"><span>磁吸套壳咔哒声 (magnetic_snap)</span><button class="play-chip" onclick="toggleAudio(this, './framenote/sfx/magnetic_snap.wav', false)">▶ 点听</button></div>
-        <div class="sfx-item"><span>三平台一键导出音 (export_chime)</span><button class="play-chip" onclick="toggleAudio(this, './framenote/sfx/export_triple_chime.wav', false)">▶ 点听</button></div>
-      </div>
-    </section>
-
-    <section class="card">
-      <span class="badge b-orange">苹果官方 886×1920 规格 · WaitCam（真实 iOS 26 取景器 + 修复肤色）</span>
-      <h2>16s 实机 UI 预览片：12h 暗房倒计时 + 3 款内置真胶卷 + 接触印相单</h2>
-      <div class="proof">
-        <b>本轮修透的点：</b>改为 <b>886×1920</b> 真实取景器界面；彻底修复第 5 秒脸部过曝死白（保留自然通透肤色与暖光晕）；3 款样片换用 <b>3 张完全不同照片 + 统一 35mm 齿孔框</b>，严格对齐源码真实胶卷名（<b>800T 霓虹夜色 / Chrome 100 暖金 / Club 400 黑白</b>），删掉所有价签、竞品拉踩与未实现功能。
-      </div>
-      <video controls playsinline preload="metadata" poster="./waitcam/poster.jpg" src="./waitcam/preview.mp4"></video>
-      <img class="preview-img" src="./waitcam/showcase.png" alt="WaitCam 3款内置实拍胶卷" />
-      <div class="sfx-list">
-        <div class="sfx-item"><span>① 35mm 双帘机械快门声</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/shutter_35mm_click.wav', false)">▶ 点听</button></div>
-        <div class="sfx-item"><span>② 胶卷拨轮棘轮过片声</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/film_wind_gear.wav', false)">▶ 点听</button></div>
-        <div class="sfx-item"><span>③ 闪光灯电容充能蜂鸣</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/flash_capacitor_charge.wav', false)">▶ 点听</button></div>
-        <div class="sfx-item"><span>④ 12h 暗房到期开封铃</span><button class="play-chip" onclick="toggleAudio(this, './waitcam/sfx/darkroom_unseal_chime.wav', false)">▶ 点听</button></div>
-      </div>
-    </section>
-  </div>
-
-  <!-- 3. DOUYIN VERIFIED MASTER TRACKS -->
+  <!-- 2. DOUYIN VIDEO + MASTER TRACKS -->
   <div class="grid" id="sec-douyin">
     <section class="card">
-      <span class="badge b-pink">抖音 / 汽水音乐重做 · 48kHz 真无损母带 + 全程逐秒实听验收</span>
-      <h2>不再拿 Lyria 3.5 硬凑错词中文：直打它最强音色 + 抖音两大刚需播放池</h2>
+      <span class="badge b-pink">抖音 / 汽水 + 网易云 · 真无损母带 + 配套「以画带歌」冷启动短视频</span>
+      <h2>不再傻等自然流量：过审当天直接发这 2 条 9:16 挂原声视频破零</h2>
       <div class="proof">
-        <b>本轮修透的点：</b>彻底删除此前咬字唱崩的 2 首假无损中文歌，改为从 Flow Music 直下 <b>48kHz 16-bit 真无损 PCM WAV 母带</b>再封装为 FLAC（均 &lt;17MB）：① <b>0 秒直进人声副歌、逐词零错字的欧美深夜治愈女声 R&amp;B</b>；② <b>首秒古筝抓耳、口播/汉服变装刚需的国风电影燃向纯音乐</b>。
+        <b>为什么必须配视频：</b>2026 汽水音乐纯传歌基本 0 播放；必须发带情绪钩子、同步双语字幕与评论区互动诱饵的 18 秒竖屏视频挂载同名原声，才能把抖音流量灌进汽水音乐吃分成与热歌激励。
       </div>
 
       <div class="song-box">
         <div class="song-head">
           <img src="./douyin/01_Midnight_Coffee_cover_3000.jpg" alt="Midnight Coffee" />
           <div class="song-meta">
-            <h3>①《Midnight Coffee》· 欧美深夜治愈女声 R&amp;B (2:20)</h3>
-            <span>0:00.2 直进副歌零前奏 · 咖啡探店 / 雨夜车载 / 夜景 Vlog / TikTok 通用</span>
+            <h3>①《Midnight Coffee》· 欧美深夜治愈女声 (2:20)</h3>
+            <span>0:00.2 直进副歌 · 建议 22:30–23:30 发视频挂原声</span>
           </div>
         </div>
+        <video controls playsinline preload="metadata" poster="./douyin/01_Midnight_Coffee_cover_3000.jpg" src="./douyin/01_Midnight_Coffee_douyin_video.mp4"></video>
         <audio controls preload="none" src="./douyin/01_Midnight_Coffee.mp3"></audio>
-        <details><summary>点此展开复制 100% 逐词核对过的完整歌词</summary>[Chorus]
-Midnight coffee by the rainy glass
-Watching neon streetlights flicker past
-All the heavy noise is fading out
-Only quiet magic here right now
-
-[Verse 1]
-Long day running through a crowded train
-Checking messages I can't explain
-Steam is rising from a ceramic cup
-Breathing slowly till the stars wake up
-
-[Chorus]
-Midnight coffee by the rainy glass
-Watching neon streetlights flicker past
-All the heavy noise is fading out
-Only quiet magic here right now
-
-[Bridge]
-Leave tomorrow on the other side
-No more rushing through the city tide
-Warm light glowing on my fingertips
-Softest melody upon my lips
-
-[Chorus]
-Midnight coffee by the rainy glass
-Watching neon streetlights flicker past
-All the heavy noise is fading out
-Only quiet magic here right now</details>
         <div class="btn-row">
           <a class="btn secondary" href="./douyin/01_Midnight_Coffee.flac" download>⬇ 真无损 FLAC (12.4MB)</a>
-          <a class="btn secondary" href="./douyin/01_Midnight_Coffee_cover_3000.jpg" download>⬇ 3000px 封面</a>
+          <a class="btn secondary" href="./douyin/01_Midnight_Coffee_douyin_video.mp4" download>⬇ 抖音冷启动视频 (6.4MB)</a>
           <a class="btn secondary" href="./douyin/01_Midnight_Coffee_lyrics.txt" download>⬇ 歌词 TXT</a>
         </div>
       </div>
@@ -202,16 +144,46 @@ Only quiet magic here right now</details>
         <div class="song-head">
           <img src="./douyin/02_Changan_Snow_Night_cover_3000.jpg" alt="长安雪夜" />
           <div class="song-meta">
-            <h3>②《长安雪夜》· 国风古筝 × 笛子 × 燃向节奏 纯音乐 (2:51)</h3>
-            <span>0:00 首秒古筝抓耳 · 汉服变装 / 风景大片 / 口播语录挂载刚需（纯器乐零咬字风险）</span>
+            <h3>②《长安雪夜》· 国风古筝燃向纯音乐 (2:51)</h3>
+            <span>0:00 古筝入魂 · 建议 19:00–21:00 发视频导流「拍同款」</span>
           </div>
         </div>
+        <video controls playsinline preload="metadata" poster="./douyin/02_Changan_Snow_Night_cover_3000.jpg" src="./douyin/02_Changan_Snow_Night_douyin_video.mp4"></video>
         <audio controls preload="none" src="./douyin/02_Changan_Snow_Night.mp3"></audio>
         <div class="btn-row">
           <a class="btn secondary" href="./douyin/02_Changan_Snow_Night.flac" download>⬇ 真无损 FLAC (16.3MB)</a>
+          <a class="btn secondary" href="./douyin/02_Changan_Snow_Night_douyin_video.mp4" download>⬇ 抖音冷启动视频 (7.9MB)</a>
           <a class="btn secondary" href="./douyin/02_Changan_Snow_Night_cover_3000.jpg" download>⬇ 3000px 封面</a>
         </div>
       </div>
+    </section>
+  </div>
+
+  <!-- 3. APPLE APPS + XHS SEEDING COVERS -->
+  <div class="grid" id="sec-apps">
+    <section class="card">
+      <span class="badge b-purple">苹果精品 ① · 壳记 FrameNote（886×1920 预览片 + 小红书 3:4 种草首图）</span>
+      <h2>商店页与小红书第一卖点 100% 首尾对齐（防点击流失）</h2>
+      <div class="proof">
+        <b>完整转化链：</b>小红书用「左丑截图 vs 右套壳」反差首图拦截搜索流量 → 引导搜 App Store「壳记 FrameNote」→ 进商店页第 1 眼看到同款真实 UI 886×1920 预览片直接转化下载。
+      </div>
+      <div class="sub-h">App Store 886×1920 真 UI 合规预览片</div>
+      <video controls playsinline preload="metadata" poster="./framenote/poster.jpg" src="./framenote/preview.mp4"></video>
+      <div class="sub-h">配套小红书冷启动 3:4 高点击对比首图</div>
+      <img class="preview-img" src="./framenote/xhs-cover-3x4.png" alt="壳记小红书3:4对比首图" />
+    </section>
+
+    <section class="card">
+      <span class="badge b-orange">苹果精品 ② · WaitCam（886×1920 预览片 + 小红书 3:4 氛围首图）</span>
+      <h2>切中年轻女生「反拍照焦虑 + 12h 暗房开盲盒」情绪钩子</h2>
+      <div class="proof">
+        <b>完整转化链：</b>小红书发「拍完等 12 小时才看片治好了拍照焦虑」悬念首图 + 真人故事体笔记 → 导流 App Store 看到 886×1920 暗房开封实拍片与 3 款真胶卷（800T/Chrome100/Club400）。
+      </div>
+      <div class="sub-h">App Store 886×1920 真 UI 合规预览片</div>
+      <video controls playsinline preload="metadata" poster="./waitcam/poster.jpg" src="./waitcam/preview.mp4"></video>
+      <div class="sub-h">配套小红书冷启动 3:4 氛围感首图</div>
+      <img class="preview-img" src="./waitcam/xhs-cover-3x4.png" alt="WaitCam小红书3:4氛围首图" />
+      <img class="preview-img" src="./waitcam/showcase.png" alt="WaitCam 3款内置实拍胶卷" />
     </section>
   </div>
 
