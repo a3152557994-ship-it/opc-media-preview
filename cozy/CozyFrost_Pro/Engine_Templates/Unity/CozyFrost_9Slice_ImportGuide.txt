@@ -1,0 +1,16 @@
+COZY FROST — Unity UI (uGUI / UI Toolkit) 9-Slice Import Spec
+=============================================================
+Select each PNG in Unity -> Texture Type: Sprite (2D and UI) -> Open Sprite Editor -> Set Border (L / B / R / T):
+
+- UI/Buttons/btn_* (540x124)               : L=48, B=46, R=48, T=40
+- UI/Panels/vn_dialogue_box_frosted        : L=56, B=56, R=56, T=56
+- UI/Panels/vn_nameplate_tag               : L=36, B=20, R=36, T=20
+- UI/Panels/vn_choice_*                    : L=44, B=32, R=44, T=32
+- UI/Panels/modal_settings_window          : L=56, B=56, R=56, T=112
+- UI/Panels/toast_banner                   : L=48, B=32, R=48, T=32
+- UI/Panels/tooltip_card                   : L=36, B=36, R=36, T=80
+- UI/Controls/slider_track & bar_frame     : L=24, B=16, R=24, T=16
+
+Audio Tip:
+- Import `Audio/BGM/*.ogg` with Load Type = Streaming (or Compressed In Memory) and loop enabled on AudioSource.
+- Import `Audio/SFX/*.wav` with Load Type = Decompress On Load for zero-latency UI clicks.

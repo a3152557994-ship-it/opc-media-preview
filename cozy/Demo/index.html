@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>COZY FROST — Interactive Visual Novel & Cozy RPG UI + 20 Juicy SFX Demo</title>
+<title>COZY FROST — Interactive Visual Novel &amp; Cozy RPG UI + 20 Juicy SFX + Dynamic BGM Demo</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-tap-highlight-color: transparent; }
   body {
@@ -37,7 +37,7 @@
     font-size: 14px;
     color: #5a4033;
   }
-  .icon-bar { display: flex; gap: 8px; flex-wrap: wrap; }
+  .icon-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
   .ico-btn {
     width: 52px;
     height: 52px;
@@ -49,6 +49,24 @@
   .ico-btn img { width: 100%; height: 100%; object-fit: contain; }
   .ico-btn:hover { transform: translateY(-3px) scale(1.06); }
   .ico-btn:active { transform: scale(0.92); }
+  .duck-pill {
+    height: 42px;
+    padding: 0 16px;
+    border-radius: 99px;
+    border: 2.5px solid #8c6b56;
+    background: rgba(255, 250, 244, 0.92);
+    color: #5c4336;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .duck-pill.active {
+    background: #dceed6;
+    border-color: #537a4c;
+    color: #365431;
+  }
 
   .center-stage {
     display: flex;
@@ -63,7 +81,7 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
-    width: min(460px, 94vw);
+    width: min(470px, 94vw);
   }
   .vn-choice {
     height: 56px;
@@ -225,7 +243,8 @@
       <span id="coinCount">🪙 420</span>
     </div>
     <div class="icon-bar">
-      <button class="ico-btn" title="Switch BGM" onclick="cycleBgm()"><img src="../CozyFrost_Pro/UI/Icons/icon_volume_on.png" alt="BGM" /></button>
+      <button class="duck-pill" id="duckPill" onclick="toggleDuck()">🎧 Dialogue Soft: OFF</button>
+      <button class="ico-btn" title="Switch BGM (.OGG Zero-Gap)" onclick="cycleBgm()"><img src="../CozyFrost_Pro/UI/Icons/icon_volume_on.png" alt="BGM" /></button>
       <button class="ico-btn" title="Inventory" onclick="openModal('invModal')"><img src="../CozyFrost_Pro/UI/Icons/icon_backpack.png" alt="Bag" /></button>
       <button class="ico-btn" title="Settings" onclick="openModal('setModal')"><img src="../CozyFrost_Pro/UI/Icons/icon_settings.png" alt="Settings" /></button>
       <button class="ico-btn" title="Save Game" onclick="saveGame()"><img src="../CozyFrost_Pro/UI/Icons/icon_save.png" alt="Save" /></button>
@@ -237,7 +256,7 @@
     <div class="choice-stack">
       <button class="vn-choice" onclick="switchScene(0)">☕ Rainy Matcha Café Scene + Morning BGM</button>
       <button class="vn-choice" onclick="switchScene(1)">🌸 Sakura Sunset Veranda + Twilight BGM</button>
-      <button class="vn-choice" onclick="openModal('setModal')">⚙️ Test Settings Modal (Slider / Toggle / Checkbox)</button>
+      <button class="vn-choice" onclick="openModal('setModal')">⚙️ Test Settings Modal + Dialogue Ducking</button>
     </div>
   </section>
 
@@ -245,7 +264,7 @@
     <div class="nameplate" id="speaker">MOMO • BARISTA</div>
     <div class="dialogue-box" onclick="nextLine()">
       <div class="dialogue-text" id="dlgText">
-        "Welcome to Cozy Frost! Tap any button, toggle, slider, or inventory slot to feel all 20 warm tactile UI sound effects &amp; seamless BGM loops."
+        "Welcome to Cozy Frost! Tap any button, toggle, slider, or Dialogue Soft pill to hear 20 tactile UI SFX, zero-gap .OGG loops &amp; dynamic 1.8kHz dialogue ducking!"
       </div>
       <div class="dialogue-hint">Tap dialogue box to advance text ▼</div>
     </div>
@@ -304,19 +323,31 @@
 
 <script>
   const SFX_BASE = "../CozyFrost_Pro/Audio/SFX/";
+  const probe = document.createElement("audio");
+  const canOgg = !!(probe.canPlayType && probe.canPlayType('audio/ogg; codecs="vorbis"').replace(/no/, ""));
+  const ext = canOgg ? ".ogg" : ".mp3";
+
   const BGMS = [
-    { name: "01 Morning Matcha Café (86 BPM)", src: "../CozyFrost_Pro/Audio/BGM/01_Morning_Matcha_Cafe_Loop.mp3" },
-    { name: "02 Rainy Afternoon Lo-Fi (78 BPM)", src: "../CozyFrost_Pro/Audio/BGM/02_Rainy_Afternoon_LoFi_Loop.mp3" },
-    { name: "03 Sakura Courtyard Twilight (94 BPM)", src: "../CozyFrost_Pro/Audio/BGM/03_Sakura_Twilight_Loop.mp3" }
+    { name: "01 Morning Matcha Café (94 BPM)", stem: "01_Morning_Matcha_Cafe" },
+    { name: "02 Rainy Afternoon Lo-Fi (78 BPM)", stem: "02_Rainy_Afternoon_LoFi" },
+    { name: "03 Sakura Courtyard Twilight (120 BPM)", stem: "03_Sakura_Twilight" }
   ];
-  const bgm = new Audio(BGMS[0].src);
+
+  function getBgmUrl(idx, soft) {
+    if (soft && canOgg) {
+      return "../CozyFrost_Pro/Audio/BGM_Dialogue_Layers/" + BGMS[idx].stem + "_Dialogue_Soft_Loop.ogg";
+    }
+    return "../CozyFrost_Pro/Audio/BGM/" + BGMS[idx].stem + "_Loop" + ext;
+  }
+
+  const bgm = new Audio(getBgmUrl(0, false));
   bgm.loop = true; bgm.volume = 0.72;
-  let bgmIdx = 0, coins = 420, togOn = true, chkOn = true, lineIdx = 0;
+  let bgmIdx = 0, coins = 420, togOn = true, chkOn = true, lineIdx = 0, isSoft = false, autoSoft = false;
 
   const lines = [
-    ["MOMO • BARISTA", "\"Welcome to Cozy Frost! Tap any button, toggle, slider, or inventory slot to feel all 20 warm tactile UI sound effects & seamless BGM loops.\""],
-    ["MOMO • BARISTA", "\"Unlike half-baked packs with just 3 buttons, Cozy Frost ships with 3 button color themes, sliders, toggles, checkboxes, inventory grids & 24 Retina icons!\""],
-    ["HANA • DEV", "\"Start with our FREE Lite Pack ($0) for your game jam, or unlock the full 60-component Pro Kit + 20 SFX + 3 Beat-Matched BGM Loops + Commercial License for just $4.99.\""]
+    ["MOMO • BARISTA", "\"Welcome to Cozy Frost! Tap any button, toggle, slider, or Dialogue Soft pill to hear 20 tactile UI SFX, zero-gap .OGG loops & dynamic 1.8kHz dialogue ducking!\""],
+    ["MOMO • BARISTA", "\"Every BGM now ships in 48kHz 16-bit Lossless .WAV + zero-gap .OGG + .MP3, PLUS phase-locked Dialogue Soft layers so music never clashes with story reading!\""],
+    ["HANA • DEV", "\"Start with our FREE Lite Pack ($0) for your game jam, or unlock the full 60-component Pro Kit + 20 SFX + WAV/OGG/Dialogue Stems + Commercial License for just $4.99.\""]
   ];
 
   function playSfx(file) {
@@ -328,7 +359,30 @@
     const t = document.getElementById("toast");
     t.textContent = msg; t.classList.add("show");
     clearTimeout(t._tm);
-    t._tm = setTimeout(()=>t.classList.remove("show"), 1800);
+    t._tm = setTimeout(()=>t.classList.remove("show"), 1900);
+  }
+  function syncLayer(soft) {
+    isSoft = soft;
+    const curT = bgm.currentTime || 0;
+    const paused = bgm.paused;
+    bgm.src = getBgmUrl(bgmIdx, isSoft);
+    bgm.loop = true;
+    bgm.addEventListener("loadedmetadata", function once() {
+      bgm.removeEventListener("loadedmetadata", once);
+      if (curT > 0 && curT < bgm.duration) bgm.currentTime = curT;
+      if (!paused) bgm.play().catch(()=>{});
+    });
+    if (!paused) bgm.play().catch(()=>{});
+    const pill = document.getElementById("duckPill");
+    pill.classList.toggle("active", isSoft);
+    pill.textContent = isSoft ? "🎧 Dialogue Soft: ON" : "🎧 Dialogue Soft: OFF";
+  }
+  function toggleDuck() {
+    playSfx("05_ui_toggle_on.wav");
+    autoSoft = false;
+    if (bgm.paused) bgm.play().catch(()=>{});
+    syncLayer(!isSoft);
+    showToast(isSoft ? "🎧 1.8kHz Dialogue Soft Layer Active" : "🎵 Full Main BGM Layer Restored");
   }
   function nextLine() {
     playSfx(chkOn ? "12_ui_dialogue_advance.wav" : "01_ui_pop_soft.wav");
@@ -339,7 +393,7 @@
   function cycleBgm() {
     playSfx("03_ui_confirm_chime.wav");
     if (!bgm.paused) bgmIdx = (bgmIdx + 1) % BGMS.length;
-    bgm.src = BGMS[bgmIdx].src;
+    bgm.src = getBgmUrl(bgmIdx, isSoft);
     bgm.loop = true;
     bgm.play().catch(()=>{});
     showToast("🎵 Playing: " + BGMS[bgmIdx].name);
@@ -352,17 +406,20 @@
     ];
     document.body.style.backgroundImage = `url('${bgs[idx]}')`;
     bgmIdx = idx === 0 ? 0 : 2;
-    bgm.src = BGMS[bgmIdx].src;
+    bgm.src = getBgmUrl(bgmIdx, isSoft);
+    bgm.loop = true;
     bgm.play().catch(()=>{});
     showToast(idx === 0 ? "☕ Rainy Matcha Café" : "🌸 Sakura Sunset Veranda");
   }
   function openModal(id) {
     playSfx(id === "invModal" ? "14_ui_inventory_open.wav" : "01_ui_pop_soft.wav");
     document.getElementById(id).classList.add("open");
+    if (!bgm.paused && !isSoft) { autoSoft = true; syncLayer(true); }
   }
   function closeModals() {
     playSfx("04_ui_cancel_soft.wav");
     document.querySelectorAll(".modal-bg").forEach(m => m.classList.remove("open"));
+    if (autoSoft) { autoSoft = false; syncLayer(false); }
   }
   function saveGame() { playSfx("13_ui_save_sparkle.wav"); showToast("✨ Game Progress Saved!"); }
   function collectCoin() {
