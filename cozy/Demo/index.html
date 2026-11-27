@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>COZY FROST — Interactive Visual Novel &amp; Cozy RPG UI + 20 Juicy SFX + Dynamic BGM Demo</title>
+<title>COZY FROST — 100% Free ($0+ PWYW) Visual Novel &amp; Cozy RPG UI + 20 Juicy SFX + Dynamic BGM Demo</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-tap-highlight-color: transparent; }
   body {
@@ -14,7 +14,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 16px;
+    padding: 14px 16px 12px;
     transition: background-image 0.45s ease;
   }
   .top-bar {
@@ -54,7 +54,7 @@
     padding: 0 16px;
     border-radius: 99px;
     border: 2.5px solid #8c6b56;
-    background: rgba(255, 250, 244, 0.92);
+    background: rgba(255, 250, 244, 0.94);
     color: #5c4336;
     font-family: inherit;
     font-weight: 700;
@@ -75,13 +75,13 @@
     justify-content: center;
     gap: 14px;
     margin: auto 0;
-    padding: 16px 0;
+    padding: 12px 0;
   }
   .choice-stack {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    width: min(470px, 94vw);
+    width: min(490px, 94vw);
   }
   .vn-choice {
     height: 56px;
@@ -125,24 +125,42 @@
   }
   .dialogue-box {
     background: url("../CozyFrost_Pro/UI/Panels/vn_dialogue_box_frosted.png") no-repeat center / 100% 100%;
-    min-height: 168px;
-    padding: 36px 34px 28px;
+    min-height: 162px;
+    padding: 34px 34px 24px;
     cursor: pointer;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
   }
   .dialogue-text {
-    font-size: clamp(14px, 2.8vw, 18px);
-    line-height: 1.6;
+    font-size: clamp(14px, 2.8vw, 17.5px);
+    line-height: 1.58;
     color: #543b2e;
     font-weight: 600;
   }
   .dialogue-hint {
     font-size: 12px;
     color: #9e7864;
-    margin-top: 10px;
+    margin-top: 8px;
     text-align: right;
+  }
+  .comm-ribbon {
+    width: min(920px, 96vw);
+    margin: 8px auto 0;
+    background: rgba(255, 250, 244, 0.94);
+    border: 2.5px solid #92725c;
+    border-radius: 16px;
+    padding: 8px 16px;
+    font-size: 12.5px;
+    color: #543b2e;
+    text-align: center;
+    line-height: 1.45;
+    user-select: text;
+  }
+  .comm-ribbon a {
+    color: #3d6b35;
+    font-weight: 800;
+    text-decoration: underline;
   }
 
   .modal-bg {
@@ -164,6 +182,7 @@
     border-radius: 26px;
     overflow: hidden;
     box-shadow: 0 20px 48px rgba(42, 28, 20, 0.35);
+    user-select: text;
   }
   .modal-head {
     background: #dceed6;
@@ -239,7 +258,7 @@
 
   <header class="top-bar">
     <div class="hud-pill">
-      <span>DAY 14 • SUNNY</span>
+      <span>100% FREE ($0+)</span>
       <span id="coinCount">🪙 420</span>
     </div>
     <div class="icon-bar">
@@ -260,21 +279,26 @@
     </div>
   </section>
 
-  <section class="dialogue-wrap">
-    <div class="nameplate" id="speaker">MOMO • BARISTA</div>
-    <div class="dialogue-box" onclick="nextLine()">
-      <div class="dialogue-text" id="dlgText">
-        "Welcome to Cozy Frost! Tap any button, toggle, slider, or Dialogue Soft pill to hear 20 tactile UI SFX, zero-gap .OGG loops &amp; dynamic 1.8kHz dialogue ducking!"
+  <div>
+    <section class="dialogue-wrap">
+      <div class="nameplate" id="speaker">MOMO • BARISTA</div>
+      <div class="dialogue-box" onclick="nextLine()">
+        <div class="dialogue-text" id="dlgText">
+          "Welcome to Cozy Frost! All 60 Retina UI widgets, 20 tactile SFX, 48kHz WAV/OGG loops &amp; 1.8kHz Dialogue Soft ducking layers are 100% FREE ($0+ Pay What You Want) for commercial games!"
+        </div>
+        <div class="dialogue-hint">Tap dialogue box to advance text ▼</div>
       </div>
-      <div class="dialogue-hint">Tap dialogue box to advance text ▼</div>
+    </section>
+    <div class="comm-ribbon">
+      🛠️ <strong>100% Free for Commercial Games!</strong> Need matching custom adaptive loops, foley SFX, or full UI skinning tailored to your Steam / Mobile release? Commission a fast-turnaround custom pack → <a href="mailto:a3152557994@gmail.com">a3152557994@gmail.com</a>
     </div>
-  </section>
+  </div>
 
   <!-- Settings Modal -->
   <div class="modal-bg" id="setModal" onclick="closeModals()">
     <div class="modal-panel" onclick="event.stopPropagation()">
       <div class="modal-head">
-        <span>⚙️ Settings UI Controls Preview</span>
+        <span>⚙️ Settings UI Controls &amp; Custom Orders</span>
         <button class="ico-btn" style="width:36px;height:36px;" onclick="closeModals()"><img src="../CozyFrost_Pro/UI/Icons/icon_close.png" alt="Close" /></button>
       </div>
       <div class="modal-body">
@@ -290,6 +314,9 @@
           <span>Typewriter Blip SFX</span>
           <img id="chkImg" src="../CozyFrost_Pro/UI/Controls/checkbox_checked.png" style="height:36px;cursor:pointer;" onclick="flipCheck()" />
         </div>
+        <div style="background:#f3f9ef;border:2px solid #8aba7e;border-radius:14px;padding:10px 12px;font-size:12.5px;line-height:1.5;color:#3d5937;">
+          ☕ <strong>$0+ Pay What You Want (Full Complete Kit)!</strong> Voluntary tips ($3) &amp; custom Steam/Mobile UI + audio commissions open → <a href="mailto:a3152557994@gmail.com" style="color:#2b5424;font-weight:800;">a3152557994@gmail.com</a>
+        </div>
         <div style="display:flex;gap:10px;justify-content:flex-end;">
           <button class="cozy-btn peach" onclick="playSfx('19_ui_error_bonk.wav')">Test Bonk SFX</button>
           <button class="cozy-btn" onclick="playSfx('17_ui_quest_complete.wav');closeModals()">Apply &amp; Close</button>
@@ -302,7 +329,7 @@
   <div class="modal-bg" id="invModal" onclick="closeModals()">
     <div class="modal-panel" onclick="event.stopPropagation()">
       <div class="modal-head">
-        <span>🎒 Cozy Inventory &amp; 24 Icon Kit</span>
+        <span>🎒 Cozy Inventory &amp; 24 Icon Kit (100% Free!)</span>
         <button class="ico-btn" style="width:36px;height:36px;" onclick="closeModals()"><img src="../CozyFrost_Pro/UI/Icons/icon_close.png" alt="Close" /></button>
       </div>
       <div class="modal-body">
@@ -345,9 +372,9 @@
   let bgmIdx = 0, coins = 420, togOn = true, chkOn = true, lineIdx = 0, isSoft = false, autoSoft = false;
 
   const lines = [
-    ["MOMO • BARISTA", "\"Welcome to Cozy Frost! Tap any button, toggle, slider, or Dialogue Soft pill to hear 20 tactile UI SFX, zero-gap .OGG loops & dynamic 1.8kHz dialogue ducking!\""],
-    ["MOMO • BARISTA", "\"Every BGM now ships in 48kHz 16-bit Lossless .WAV + zero-gap .OGG + .MP3, PLUS phase-locked Dialogue Soft layers so music never clashes with story reading!\""],
-    ["HANA • DEV", "\"Start with our FREE Lite Pack ($0) for your game jam, or unlock the full 60-component Pro Kit + 20 SFX + WAV/OGG/Dialogue Stems + Commercial License for just $4.99.\""]
+    ["MOMO • BARISTA", "\"Welcome to Cozy Frost! All 60 Retina UI widgets, 20 tactile SFX, 48kHz WAV/OGG loops & 1.8kHz Dialogue Soft ducking layers are 100% FREE ($0+ Pay What You Want) for commercial games!\""],
+    ["MOMO • BARISTA", "\"Every BGM ships in 48kHz 16-bit Lossless .WAV + zero-gap .OGG + .MP3, PLUS phase-locked Dialogue Soft layers & drop-in Ren'Py / Godot 4 / Unity templates!\""],
+    ["HANA • DEV", "\"Grab the complete lossless kit for $0, drop a $3 coffee in the Tip Jar if it helps, or commission custom UI & adaptive audio for your Steam/Mobile game → a3152557994@gmail.com!\""]
   ];
 
   function playSfx(file) {

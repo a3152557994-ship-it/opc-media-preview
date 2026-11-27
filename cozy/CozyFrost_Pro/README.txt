@@ -1,7 +1,19 @@
-COZY FROST PRO — Quick Engine Setup, 9-Slice & Dynamic Audio Guide
-===================================================================
+COZY FROST — Complete Visual Novel & Cozy RPG UI + Adaptive Audio Guide (100% Free / $0+ PWYW)
+==============================================================================================
 
-CONTENTS (60 UI PNGs + 20 WAV SFX + 3 WAV/OGG/MP3 BGM Loops + 3 Dialogue Ducking Stems + 2 1080p BGs):
+Thank you for downloading the complete COZY FROST v1.0 kit!
+100% Free ($0+ Pay What You Want) for unlimited commercial & indie games.
+
+----------------------------------------------------------------------------------------------
+🛠️ 100% Free for Commercial Games! Need matching custom adaptive loops, foley SFX, or full UI
+skinning tailored to your Steam / Mobile release?
+Commission a fast-turnaround custom pack → a3152557994@gmail.com
+
+☕ Love using Cozy Frost in your project? Voluntary tips ($3 / $5 on itch.io or via Creem
+Supporter) keep more lossless, zero-paywall indie kits coming!
+----------------------------------------------------------------------------------------------
+
+CONTENTS (All 60 UI PNGs + 20 WAV SFX + 3 WAV/OGG/MP3 BGM Loops + 3 Dialogue Ducking Stems + 2 1080p BGs):
 - UI/Buttons/             : 12 PNGs (3 themes x 4 states: normal/hover/pressed/disabled)
 - UI/Controls/            : 12 PNGs (sliders, toggles, checkboxes, dropdown, HP/stamina bars)
 - UI/Panels/              : 12 PNGs (dialogue box, nameplate, choices, modal, slots, HUD, toast, tooltip, tabs)
